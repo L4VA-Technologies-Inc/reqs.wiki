@@ -73,6 +73,8 @@ Key workflows should be detailed with user stories covering:
      - Display a summary of vault settings.
      - CTAs: Launch Vault, Save for Later, Delete.
 
+[Create, Contribute, Invest Flows](https://docs.google.com/drawings/d/1iSaIp7J2HKekSiTn0bTZ8UtPOKUyCm1246vepzib7Uk/edit?usp=sharing)
+
 ---
 
 ### Fractionalization
@@ -94,6 +96,8 @@ Key workflows should be detailed with user stories covering:
      - Percentage of tokens offered.
      - Tokens remaining for purchase.
    - Input investment amount in ADA and calculate FT awards.
+
+[Create, Contribute, Invest Flows](https://docs.google.com/drawings/d/1iSaIp7J2HKekSiTn0bTZ8UtPOKUyCm1246vepzib7Uk/edit?usp=sharing)
 
 ---
 
@@ -123,3 +127,4 @@ Key workflows should be detailed with user stories covering:
 5. **Governance Effects**
    - Liquidated vault proceeds are distributed pro-rata to FT holders.
 
+[Governance Flow Diagram](https://docs.google.com/drawings/d/1tvqd4Bjoflyta9kY-iBNYNiV1uYO7jSYuEAiUuthvxs/edit?usp=sharing)

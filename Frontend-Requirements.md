@@ -73,7 +73,7 @@ Key workflows should be detailed with user stories covering:
      - Display a summary of vault settings.
      - CTAs: Launch Vault, Save for Later, Delete.
 
-[Create, Contribute, Invest Flows](https://docs.google.com/drawings/d/1iSaIp7J2HKekSiTn0bTZ8UtPOKUyCm1246vepzib7Uk/edit?usp=sharing)
+[Create, Contribute, Invest Flow Diagram](https://docs.google.com/drawings/d/1iSaIp7J2HKekSiTn0bTZ8UtPOKUyCm1246vepzib7Uk/edit?usp=sharing)
 
 ---
 
@@ -97,7 +97,7 @@ Key workflows should be detailed with user stories covering:
      - Tokens remaining for purchase.
    - Input investment amount in ADA and calculate FT awards.
 
-[Create, Contribute, Invest Flows](https://docs.google.com/drawings/d/1iSaIp7J2HKekSiTn0bTZ8UtPOKUyCm1246vepzib7Uk/edit?usp=sharing)
+[Create, Contribute, Invest Flow Diagram](https://docs.google.com/drawings/d/1iSaIp7J2HKekSiTn0bTZ8UtPOKUyCm1246vepzib7Uk/edit?usp=sharing)
 
 ---
 

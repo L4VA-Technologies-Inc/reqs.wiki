@@ -89,13 +89,13 @@ Key workflows should be detailed with user stories covering:
      - Asset Type: NFT, Fungible Token.
      - Policy ID.
 
-2. **Investment Page**
+2. **Acquire Page**
    - Display details:
      - Funding window remaining.
      - Total FT supply.
      - Percentage of tokens offered.
      - Tokens remaining for purchase.
-   - Input investment amount in ADA and calculate FT awards.
+   - Input acquire amount in ADA and calculate FT awards.
 
 [Create, Contribute, Invest Flow Diagram](https://docs.google.com/drawings/d/1iSaIp7J2HKekSiTn0bTZ8UtPOKUyCm1246vepzib7Uk/edit?usp=sharing)
 
